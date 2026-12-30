@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "id": "neat-sqlite",
+  "publisher": "xiaomingio",
+  "name": "Neat SQLite",
+  "author": {
+    "name": "xiaomingio"
+  },
+  "execution": "sandboxed-ui",
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "neat-sqlite-editor",
+        "title": "Neat SQLite",
+        "extensions": [
+          ".sqlite",
+          ".sqlite3",
+          ".db",
+          ".db3"
+        ],
+        "priority": "default",
+        "contentKind": "bytes",
+        "frame": "isolated",
+        "entry": "dist/index.html"
+      }
+    ]
+  },
+  "version": "0.2.0",
+  "description": "Browse SQLite tables and safely edit records with staged changes and transaction saves.",
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/xiaomingio/neat-sqlite.git"
+}
